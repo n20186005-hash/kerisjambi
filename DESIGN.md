@@ -2,7 +2,7 @@
 
 ## Posisi Situs
 
-Situs ini adalah panduan wisata independen dan nirlaba untuk **Tugu Keris Siginjai** di Kota Jambi. Situs tidak bertindak sebagai operator tempat, penjual tiket, atau pemberi rekomendasi komersial. Informasi praktis ditulis dengan nada hati-hati dan mengarahkan pengunjung untuk melakukan verifikasi menjelang perjalanan.
+Situs ini adalah panduan wisata independen untuk **Tugu Keris Siginjai** di Kota Jambi. Situs tidak bertindak sebagai operator tempat, penjual tiket, atau pemberi rekomendasi komersial. Informasi praktis ditulis dengan nada hati-hati dan mengarahkan pengunjung untuk melakukan verifikasi menjelang perjalanan.
 
 ## Bahasa dan Suara
 

@@ -103,7 +103,7 @@ const batchB: Record<string, { id: TopicContent; en: TopicContent }> = {
         },
         {
           q: "Apakah panduan ini menjual tiket transportasi?",
-          a: "Tidak. Ini panduan pengunjung independen dan nirlaba; tidak ada penjualan tiket atau kemitraan dengan operator mana pun.",
+          a: "Tidak. Ini panduan pengunjung independen; tidak ada penjualan tiket atau kemitraan dengan operator mana pun.",
         },
       ],
     },
@@ -160,7 +160,7 @@ const batchB: Record<string, { id: TopicContent; en: TopicContent }> = {
         },
         {
           q: "Does this guide sell transport tickets?",
-          a: "No. This is an independent, non-profit visitor guide; there is no ticket sales or partnership with any operator.",
+          a: "No. This is an independent visitor guide; there is no ticket sales or partnership with any operator.",
         },
       ],
     },
@@ -221,7 +221,7 @@ const batchB: Record<string, { id: TopicContent; en: TopicContent }> = {
         },
         {
           q: "Apakah panduan ini membayar referral operator?",
-          a: "Tidak. Panduan independen nirlaba; tidak ada afiliasi atau rekomendasi komersial.",
+          a: "Tidak. Panduan independen; tidak ada afiliasi atau rekomendasi komersial.",
         },
       ],
     },
@@ -278,7 +278,7 @@ const batchB: Record<string, { id: TopicContent; en: TopicContent }> = {
         },
         {
           q: "Does this guide pay operator referrals?",
-          a: "No. This is an independent non-profit guide; there is no affiliation or commercial recommendation.",
+          a: "No. This is an independent guide; there is no affiliation or commercial recommendation.",
         },
       ],
     },
@@ -770,14 +770,14 @@ const batchAC: Record<string, { id: TopicContent; en: TopicContent }> = {
   "sejarah-keris-siginjai": {
     id: {
       metaTitle: "Sejarah Keris Siginjai: Simbol Budaya Jambi | Tugu Keris",
-      metaDescription: "Keris Siginjai adalah simbol budaya Jambi yang diabadikan dalam lambang daerah. Panduan independen nirlaba merangkum sejarah dan maknanya, merujuk Pemerintah Kota Jambi.",
+      metaDescription: "Keris Siginjai adalah simbol budaya Jambi yang diabadikan dalam lambang daerah. Panduan independen merangkum sejarah dan maknanya, merujuk Pemerintah Kota Jambi.",
       h1: "Sejarah Keris Siginjai: Simbol Budaya Jambi",
       lead: "Keris Siginjai bukan sekadar senjata, melainkan lambang identitas masyarakat Jambi yang hingga kini dijadikan rujukan budaya. Halaman ini merangkum maknanya secara independen, merujuk publikasi resmi Pemerintah Kota Jambi.",
       facts: [
         { label: "IKON", value: "Lambang daerah" },
         { label: "BUDAYA", value: "Warisan Melayu" },
         { label: "RUJUKAN", value: "Pemkot Jambi" },
-        { label: "STATUS", value: "Nirlaba" },
+        { label: "STATUS", value: "Independen" },
       ],
       sections: [
         {
@@ -800,26 +800,26 @@ const batchAC: Record<string, { id: TopicContent; en: TopicContent }> = {
             "Menjadi titik temu warga dan pengunjung.",
             "Merujuk sumber resmi, bukan opini.",
           ],
-          callout: "Artikel ini independen dan nirlaba; tidak menjual tiket atau menyatakan diri sebagai situs resmi pemerintah.",
+          callout: "Artikel ini independen; tidak menjual tiket atau menyatakan diri sebagai situs resmi pemerintah.",
         },
       ],
       faqs: [
         { q: "Apa itu Keris Siginjai?", a: "Keris Siginjai adalah keris yang menjadi simbol budaya Jambi dan diabadikan dalam lambang daerah. Ia dipandang sebagai representasi identitas, bukan hanya benda pusaka." },
         { q: "Di mana letaknya dalam lambang Jambi?", a: "Keris Siginjai menjadi bagian dari lambang Daerah Jambi. Penjelasan resmi makna setiap unsur lambang tersedia melalui Pemerintah Kota Jambi." },
         { q: "Apakah Tugu Keris Siginjai sama dengan keris aslinya?", a: "Tidak. Tugu adalah monumen berbentuk keris raksasa di Kota Baru yang mengabadikan simbol tersebut, bukan benda pusaka asli." },
-        { q: "Siapa yang mengelola informasi ini?", a: "Halaman ini dikelola sebagai panduan pengunjung independen dan nirlaba; tidak terafiliasi dengan pemerintah atau pengelola lokasi." },
+        { q: "Siapa yang mengelola informasi ini?", a: "Halaman ini dikelola sebagai panduan pengunjung independen; tidak terafiliasi dengan pemerintah atau pengelola lokasi." },
       ],
     },
     en: {
       metaTitle: "History of Keris Siginjai: Jambi's Cultural Symbol | Keris Monument",
-      metaDescription: "Keris Siginjai is a cultural symbol of Jambi enshrined in the regional emblem. An independent non-profit guide to its history and meaning, sourced from Jambi City Government.",
+      metaDescription: "Keris Siginjai is a cultural symbol of Jambi enshrined in the regional emblem. An independent guide to its history and meaning, sourced from Jambi City Government.",
       h1: "History of Keris Siginjai: Jambi's Cultural Symbol",
       lead: "The Keris Siginjai is more than a weapon—it is a symbol of Jambi identity still referenced in culture today. This page summarises its meaning independently, citing official material from Jambi City Government.",
       facts: [
         { label: "ICON", value: "Regional emblem" },
         { label: "CULTURE", value: "Melayu heritage" },
         { label: "SOURCE", value: "Jambi City Gov" },
-        { label: "STATUS", value: "Non-profit" },
+        { label: "STATUS", value: "Independent" },
       ],
       sections: [
         {
@@ -842,14 +842,14 @@ const batchAC: Record<string, { id: TopicContent; en: TopicContent }> = {
             "A meeting point for residents and visitors.",
             "Citing official sources, not opinion.",
           ],
-          callout: "This article is independent and non-profit; it does not sell tickets or claim to be an official government site.",
+          callout: "This article is independent; it does not sell tickets or claim to be an official government site.",
         },
       ],
       faqs: [
         { q: "What is the Keris Siginjai?", a: "It is a keris that became a cultural symbol of Jambi and is enshrined in the regional emblem. It represents identity rather than being only an heirloom object." },
         { q: "Where is it in Jambi's emblem?", a: "The Keris Siginjai is part of the emblem of the Jambi region. The official meaning of each emblem element is available from Jambi City Government." },
         { q: "Is the Tugu Keris Siginjai the original keris?", a: "No. The Tugu is a giant keris-shaped monument in Kota Baru that honours the symbol; it is not the original heirloom." },
-        { q: "Who manages this information?", a: "This page is run as an independent, non-profit visitor guide; it is not affiliated with the government or the site operator." },
+        { q: "Who manages this information?", a: "This page is run as an independent visitor guide; it is not affiliated with the government or the site operator." },
       ],
     },
   },
@@ -858,14 +858,14 @@ const batchAC: Record<string, { id: TopicContent; en: TopicContent }> = {
   "tugu-keris-landmark-kota-baru": {
     id: {
       metaTitle: "Tugu Keris Siginjai: Ikon Kota Baru Jambi",
-      metaDescription: "Tugu Keris Siginjai sebagai ikon Kota Baru, Jambi. Panduan independen nirlaba tentang makna monumen, letak di kawasan administrasi, dan ruang publik terbuka.",
+      metaDescription: "Tugu Keris Siginjai sebagai ikon Kota Baru, Jambi. Panduan independen tentang makna monumen, letak di kawasan administrasi, dan ruang publik terbuka.",
       h1: "Tugu Keris Siginjai: Ikon Kota Baru Jambi",
       lead: "Berdiri di kawasan Kota Baru, Tugu Keris Siginjai menjadi penanda visual kota sekaligus ruang publik terbuka. Panduan ini memaparkan perannya tanpa klaim resmi.",
       facts: [
         { label: "LOKASI", value: "Kota Baru" },
         { label: "TIPE", value: "Ruang terbuka" },
         { label: "FUNGSI", value: "Ikon kota" },
-        { label: "STATUS", value: "Nirlaba" },
+        { label: "STATUS", value: "Independen" },
       ],
       sections: [
         {
@@ -891,14 +891,14 @@ const batchAC: Record<string, { id: TopicContent; en: TopicContent }> = {
     },
     en: {
       metaTitle: "Keris Siginjai Monument: Landmark of Kota Baru, Jambi",
-      metaDescription: "The Keris Siginjai Monument as a landmark of Kota Baru, Jambi. An independent non-profit guide to its meaning, location in the administrative district, and open public space.",
+      metaDescription: "The Keris Siginjai Monument as a landmark of Kota Baru, Jambi. An independent guide to its meaning, location in the administrative district, and open public space.",
       h1: "Keris Siginjai Monument: Landmark of Kota Baru, Jambi",
       lead: "Standing in Kota Baru, the Keris Siginjai Monument is both a visual marker of the city and an open public space. This guide outlines its role without official claims.",
       facts: [
         { label: "LOCATION", value: "Kota Baru" },
         { label: "TYPE", value: "Open space" },
         { label: "ROLE", value: "City icon" },
-        { label: "STATUS", value: "Non-profit" },
+        { label: "STATUS", value: "Independent" },
       ],
       sections: [
         {
@@ -928,14 +928,14 @@ const batchAC: Record<string, { id: TopicContent; en: TopicContent }> = {
   "arsitektur-tugu-keris-jambi": {
     id: {
       metaTitle: "Arsitektur Tugu Keris Siginjai Jambi: Bentuk & Makna",
-      metaDescription: "Arsitektur Tugu Keris Siginjai: monumen berbentuk keris raksasa, tata letak di Kota Baru, dan makna visualnya. Panduan independen nirlaba.",
+      metaDescription: "Arsitektur Tugu Keris Siginjai: monumen berbentuk keris raksasa, tata letak di Kota Baru, dan makna visualnya. Panduan independen.",
       h1: "Arsitektur Tugu Keris Siginjai: Bentuk & Makna",
       lead: "Tugu Keris Siginjai menonjol karena bentuknya yang menyerupai keris raksasa. Panduan ini memaparkan tata letak dan makna visualnya tanpa mendetailkan dimensi yang tidak terverifikasi.",
       facts: [
         { label: "BENTUK", value: "Keris raksasa" },
         { label: "KAWASAN", value: "Kota Baru" },
         { label: "MAKNA", value: "Identitas" },
-        { label: "STATUS", value: "Nirlaba" },
+        { label: "STATUS", value: "Independen" },
       ],
       sections: [
         {
@@ -970,14 +970,14 @@ const batchAC: Record<string, { id: TopicContent; en: TopicContent }> = {
     },
     en: {
       metaTitle: "Architecture of Keris Siginjai Monument Jambi: Form & Meaning",
-      metaDescription: "The architecture of Keris Siginjai Monument: a giant keris-shaped monument, its layout in Kota Baru, and visual meaning. An independent non-profit guide.",
+      metaDescription: "The architecture of Keris Siginjai Monument: a giant keris-shaped monument, its layout in Kota Baru, and visual meaning. An independent guide.",
       h1: "Architecture of Keris Siginjai Monument: Form & Meaning",
       lead: "The Keris Siginjai Monument stands out for its giant keris-like form. This guide outlines its layout and visual meaning without detailing unverified dimensions.",
       facts: [
         { label: "FORM", value: "Giant keris" },
         { label: "DISTRICT", value: "Kota Baru" },
         { label: "MEANING", value: "Identity" },
-        { label: "STATUS", value: "Non-profit" },
+        { label: "STATUS", value: "Independent" },
       ],
       sections: [
         {
@@ -1016,14 +1016,14 @@ const batchAC: Record<string, { id: TopicContent; en: TopicContent }> = {
   "pahlawan-warisan-budaya-jambi": {
     id: {
       metaTitle: "Pahlawan & Warisan Budaya Jambi di Sekitar Tugu Keris",
-      metaDescription: "Pahlawan dan warisan budaya Jambi yang terekam di sekitar Tugu Keris Siginjai. Panduan independen nirlaba merujuk sumber resmi, tanpa klaim sejarah tertentu.",
+      metaDescription: "Pahlawan dan warisan budaya Jambi yang terekam di sekitar Tugu Keris Siginjai. Panduan independen merujuk sumber resmi, tanpa klaim sejarah tertentu.",
       h1: "Pahlawan & Warisan Budaya Jambi",
       lead: "Monumen di Kota Baru berada dalam suasana kota yang menyimpan ingatan akan warisan budaya Jambi. Halaman ini memaparkan konteksnya secara umum, merujuk publikasi resmi.",
       facts: [
         { label: "KONTEKS", value: "Warisan budaya" },
         { label: "KAWASAN", value: "Kota Baru" },
         { label: "RUJUKAN", value: "Pemkot Jambi" },
-        { label: "STATUS", value: "Nirlaba" },
+        { label: "STATUS", value: "Independen" },
       ],
       sections: [
         {
@@ -1058,14 +1058,14 @@ const batchAC: Record<string, { id: TopicContent; en: TopicContent }> = {
     },
     en: {
       metaTitle: "Heroes & Cultural Heritage of Jambi Around the Keris Monument",
-      metaDescription: "The heroes and cultural heritage of Jambi reflected around the Keris Siginjai Monument. An independent non-profit guide citing official sources, without specific historical claims.",
+      metaDescription: "The heroes and cultural heritage of Jambi reflected around the Keris Siginjai Monument. An independent guide citing official sources, without specific historical claims.",
       h1: "Heroes & Cultural Heritage of Jambi",
       lead: "The monument in Kota Baru sits within a city that holds the memory of Jambi's cultural heritage. This page gives general context, citing official publications.",
       facts: [
         { label: "CONTEXT", value: "Cultural heritage" },
         { label: "DISTRICT", value: "Kota Baru" },
         { label: "SOURCE", value: "Jambi City Gov" },
-        { label: "STATUS", value: "Non-profit" },
+        { label: "STATUS", value: "Independent" },
       ],
       sections: [
         {
@@ -1104,14 +1104,14 @@ const batchAC: Record<string, { id: TopicContent; en: TopicContent }> = {
   "tradisi-keris-budaya-melayu": {
     id: {
       metaTitle: "Tradisi Keris dalam Budaya Melayu Jambi",
-      metaDescription: "Tradisi keris dalam budaya Melayu Jambi dan kaitannya dengan Keris Siginjai. Panduan independen nirlaba tentang makna keris sebagai warisan, bukan senjata.",
+      metaDescription: "Tradisi keris dalam budaya Melayu Jambi dan kaitannya dengan Keris Siginjai. Panduan independen tentang makna keris sebagai warisan, bukan senjata.",
       h1: "Tradisi Keris dalam Budaya Melayu Jambi",
       lead: "Dalam budaya Melayu, keris dipandang sebagai warisan bernilai simbolis, bukan sekadar senjata. Halaman ini merangkum tradisinya secara umum dan merujuk sumber resmi.",
       facts: [
         { label: "TRADISI", value: "Warisan Melayu" },
         { label: "MAKNA", value: "Simbolik" },
         { label: "RUJUKAN", value: "Pemkot Jambi" },
-        { label: "STATUS", value: "Nirlaba" },
+        { label: "STATUS", value: "Independen" },
       ],
       sections: [
         {
@@ -1146,14 +1146,14 @@ const batchAC: Record<string, { id: TopicContent; en: TopicContent }> = {
     },
     en: {
       metaTitle: "The Keris Tradition in Jambi Melayu Culture",
-      metaDescription: "The keris tradition in Jambi Melayu culture and its link to the Keris Siginjai. An independent non-profit guide to the keris as heritage, not a weapon.",
+      metaDescription: "The keris tradition in Jambi Melayu culture and its link to the Keris Siginjai. An independent guide to the keris as heritage, not a weapon.",
       h1: "The Keris Tradition in Jambi Melayu Culture",
       lead: "In Melayu culture, the keris is a symbolic heritage valued beyond a weapon. This page summarises the tradition generally and cites official sources.",
       facts: [
         { label: "TRADITION", value: "Melayu heritage" },
         { label: "MEANING", value: "Symbolic" },
         { label: "SOURCE", value: "Jambi City Gov" },
-        { label: "STATUS", value: "Non-profit" },
+        { label: "STATUS", value: "Independent" },
       ],
       sections: [
         {
@@ -1192,14 +1192,14 @@ const batchAC: Record<string, { id: TopicContent; en: TopicContent }> = {
   "kuliner-legendaris-dekat-tugu": {
     id: {
       metaTitle: "Kuliner Legendaris Dekat Tugu Keris Siginjai Jambi",
-      metaDescription: "Kuliner legendaris di sekitar Tugu Keris Siginjai, Kota Baru: kategori masakan khas Jambi dan arah umum. Panduan independen nirlaba, tanpa rekomendasi merek.",
+      metaDescription: "Kuliner legendaris di sekitar Tugu Keris Siginjai, Kota Baru: kategori masakan khas Jambi dan arah umum. Panduan independen, tanpa rekomendasi merek.",
       h1: "Kuliner Legendaris di Sekitar Tugu Keris",
       lead: "Kawasan Kota Baru dan sekitarnya menyimpan ragam masakan khas Jambi yang dikenal lintas generasi. Panduan ini merangkum kategorinya dan arah umum, tanpa menyebutkan merek tertentu.",
       facts: [
         { label: "RAGAM", value: "Masakan khas" },
         { label: "KAWASAN", value: "Kota Baru" },
         { label: "ARAH", value: "Pusat kota" },
-        { label: "STATUS", value: "Nirlaba" },
+        { label: "STATUS", value: "Independen" },
       ],
       sections: [
         {
@@ -1229,19 +1229,19 @@ const batchAC: Record<string, { id: TopicContent; en: TopicContent }> = {
         { q: "Apa makanan khas Jambi di dekat sini?", a: "Kategori seperti tempoyak, gulai ikan patin, dan ikan baung dikenal luas. Panduan tidak menyebut merek warung tertentu." },
         { q: "Di mana mencari kuliner dekat monumen?", a: "Kawasan Kota Baru dan pusat kota menyediakan pilihan. Gunakan arah umum, bukan satu alamat wajib." },
         { q: "Apakah ada pasar makanan?", a: "Pasar tradisional di pusat kota menyediakan jajanan dan masakan rumahan. Konfirmasikan jam operasi di lokasi." },
-        { q: "Apakah panduan ini berafiliasi restoran?", a: "Tidak. Panduan independen nirlaba; tidak ada kerja sama atau endorsement dengan kedai mana pun." },
+        { q: "Apakah panduan ini berafiliasi restoran?", a: "Tidak. Panduan independen; tidak ada kerja sama atau endorsement dengan kedai mana pun." },
       ],
     },
     en: {
       metaTitle: "Legendary Food Near Keris Siginjai Monument Jambi",
-      metaDescription: "Legendary food around Keris Siginjai Monument, Kota Baru: categories of Jambi dishes and general directions. An independent non-profit guide, no brand endorsement.",
+      metaDescription: "Legendary food around Keris Siginjai Monument, Kota Baru: categories of Jambi dishes and general directions. An independent guide, no brand endorsement.",
       h1: "Legendary Food Around the Keris Monument",
       lead: "The Kota Baru area and surroundings hold Jambi dishes known across generations. This guide summarises the categories and general directions without naming specific brands.",
       facts: [
         { label: "VARIETY", value: "Local dishes" },
         { label: "AREA", value: "Kota Baru" },
         { label: "DIRECTION", value: "City centre" },
-        { label: "STATUS", value: "Non-profit" },
+        { label: "STATUS", value: "Independent" },
       ],
       sections: [
         {
@@ -1271,7 +1271,7 @@ const batchAC: Record<string, { id: TopicContent; en: TopicContent }> = {
         { q: "What Jambi food is near here?", a: "Categories like tempoyak, gulai ikan patin, and ikan baung are widely known. The guide names no specific warung." },
         { q: "Where to find food near the monument?", a: "Kota Baru and the city centre offer choices. Use general directions, not one required address." },
         { q: "Is there a food market?", a: "Traditional markets in the city centre offer snacks and home cooking. Confirm operating hours on site." },
-        { q: "Is this guide affiliated with restaurants?", a: "No. It is an independent non-profit guide; there is no partnership or endorsement with any shop." },
+        { q: "Is this guide affiliated with restaurants?", a: "No. It is an independent guide; there is no partnership or endorsement with any shop." },
       ],
     },
   },
@@ -1280,14 +1280,14 @@ const batchAC: Record<string, { id: TopicContent; en: TopicContent }> = {
   "makan-malam-kuliner-malam": {
     id: {
       metaTitle: "Makan Malam & Kuliner Malam Dekat Tugu Keris Jambi",
-      metaDescription: "Panduan makan malam dan kuliner malam di sekitar Tugu Keris Siginjai: kategori hidangan, suasana, dan waktu. Independen nirlaba, tanpa rekomendasi merek.",
+      metaDescription: "Panduan makan malam dan kuliner malam di sekitar Tugu Keris Siginjai: kategori hidangan, suasana, dan waktu. Independen, tanpa rekomendasi merek.",
       h1: "Makan Malam & Kuliner Malam di Sekitar Tugu",
       lead: "Malam hari di Kota Baru menawarkan pilihan makan santai setelah mengunjungi monumen. Panduan ini merangkum kategori hidangan malam dan suasana umum tanpa menyebut merek.",
       facts: [
         { label: "WAKTU", value: "Malam hari" },
         { label: "RAGAM", value: "Makan santai" },
         { label: "KAWASAN", value: "Kota Baru" },
-        { label: "STATUS", value: "Nirlaba" },
+        { label: "STATUS", value: "Independen" },
       ],
       sections: [
         {
@@ -1317,19 +1317,19 @@ const batchAC: Record<string, { id: TopicContent; en: TopicContent }> = {
         { q: "Apa suasana makan malam di sini?", a: "Sejuk dan terang kota, cocok santai. Kategori umum: nasi, soto, hidangan ringan." },
         { q: "Apakah aman makan malam di Kota Baru?", a: "Sebagai kawasan kota, umumnya aman untuk kunjungan singkat. Tetap waspada di persimpangan dan jaga barang." },
         { q: "Jam buka hingga pukul berapa?", a: "Bervariasi per kedai; panduan tidak mematok jam. Konfirmasikan di lokasi saat tiba." },
-        { q: "Apakah panduan merekomendasikan restoran?", a: "Tidak. Panduan nirlaba; hanya memberi kategori dan arah umum." },
+        { q: "Apakah panduan merekomendasikan restoran?", a: "Tidak. Panduan independen; hanya memberi kategori dan arah umum." },
       ],
     },
     en: {
       metaTitle: "Dinner & Night Food Near Keris Siginjai Monument Jambi",
-      metaDescription: "Guide to dinner and night food around Keris Siginjai Monument: dish categories, atmosphere, and timing. Independent non-profit, no brand endorsement.",
+      metaDescription: "Guide to dinner and night food around Keris Siginjai Monument: dish categories, atmosphere, and timing. Independent, no brand endorsement.",
       h1: "Dinner & Night Food Around the Monument",
       lead: "Evenings in Kota Baru offer relaxed dining after visiting the monument. This guide summarises night dish categories and general atmosphere without naming brands.",
       facts: [
         { label: "TIME", value: "Evenings" },
         { label: "VARIETY", value: "Casual dining" },
         { label: "AREA", value: "Kota Baru" },
-        { label: "STATUS", value: "Non-profit" },
+        { label: "STATUS", value: "Independent" },
       ],
       sections: [
         {
@@ -1359,7 +1359,7 @@ const batchAC: Record<string, { id: TopicContent; en: TopicContent }> = {
         { q: "What is the dinner atmosphere here?", a: "Cool and lit by the city, good for relaxing. Common categories: rice, soto, light dishes." },
         { q: "Is dinner in Kota Baru safe?", a: "As a city area, generally safe for a short visit. Stay alert at junctions and secure belongings." },
         { q: "Until what time are they open?", a: "Varies per shop; the guide sets no hours. Confirm on site when you arrive." },
-        { q: "Does this guide recommend restaurants?", a: "No. It is a non-profit guide; it only gives categories and general directions." },
+        { q: "Does this guide recommend restaurants?", a: "No. It is an independent guide; it only gives categories and general directions." },
       ],
     },
   },
@@ -1368,14 +1368,14 @@ const batchAC: Record<string, { id: TopicContent; en: TopicContent }> = {
   "warung-kopi-cafe-paal-lima": {
     id: {
       metaTitle: "Warung Kopi & Cafe di Paal Lima, Kota Baru Jambi",
-      metaDescription: "Warung kopi dan cafe di Paal Lima, Kota Baru dekat Tugu Keris. Panduan kategori kedai kopi & cafe, suasana, dan arah umum. Independen nirlaba.",
+      metaDescription: "Warung kopi dan cafe di Paal Lima, Kota Baru dekat Tugu Keris. Panduan kategori kedai kopi & cafe, suasana, dan arah umum. Independen.",
       h1: "Warung Kopi & Cafe di Paal Lima",
       lead: "Paal Lima dan Kota Baru memiliki kedai kopi serta cafe yang menjadi tempat bersantai warga. Panduan ini memaparkan kategorinya dan arah umum tanpa menyebut merek.",
       facts: [
         { label: "KAWASAN", value: "Paal Lima" },
         { label: "JENIS", value: "Kopi & cafe" },
         { label: "SUASANA", value: "Santai" },
-        { label: "STATUS", value: "Nirlaba" },
+        { label: "STATUS", value: "Independen" },
       ],
       sections: [
         {
@@ -1405,19 +1405,19 @@ const batchAC: Record<string, { id: TopicContent; en: TopicContent }> = {
         { q: "Di mana cafe di Paal Lima?", a: "Menyebar di koridor Kota Baru sekitar Paal Lima. Gunakan kategori 'cafe' sebagai arah umum." },
         { q: "Apakah ada warung kopi tradisional?", a: "Kategori warung kopi tersedia di kawasan ini. Panduan tidak menyebut nama tertentu." },
         { q: "Kapan cafe ramai?", a: "Biasanya pagi dan sore hari. Jam bervariasi; konfirmasikan di lokasi." },
-        { q: "Apakah panduan berafiliasi cafe?", a: "Tidak. Panduan independen nirlaba tanpa endorsement." },
+        { q: "Apakah panduan berafiliasi cafe?", a: "Tidak. Panduan independen tanpa endorsement." },
       ],
     },
     en: {
       metaTitle: "Coffee Shops & Cafés in Paal Lima, Kota Baru Jambi",
-      metaDescription: "Coffee shops and cafés in Paal Lima, Kota Baru near the Keris Monument. A guide to café categories, atmosphere, and general directions. Independent non-profit.",
+      metaDescription: "Coffee shops and cafés in Paal Lima, Kota Baru near the Keris Monument. A guide to café categories, atmosphere, and general directions. Independent.",
       h1: "Coffee Shops & Cafés in Paal Lima",
       lead: "Paal Lima and Kota Baru have coffee shops and cafés where residents relax. This guide outlines the categories and general directions without naming brands.",
       facts: [
         { label: "AREA", value: "Paal Lima" },
         { label: "TYPE", value: "Coffee & cafés" },
         { label: "MOOD", value: "Relaxed" },
-        { label: "STATUS", value: "Non-profit" },
+        { label: "STATUS", value: "Independent" },
       ],
       sections: [
         {
@@ -1447,7 +1447,7 @@ const batchAC: Record<string, { id: TopicContent; en: TopicContent }> = {
         { q: "Where are cafés in Paal Lima?", a: "Spread across Kota Baru corridors around Paal Lima. Use the 'café' category as a general direction." },
         { q: "Are there traditional coffee warung?", a: "The warung kopi category is available here. The guide names no specific one." },
         { q: "When are cafés busy?", a: "Usually mornings and afternoons. Hours vary; confirm on site." },
-        { q: "Is this guide affiliated with cafés?", a: "No. It is an independent non-profit guide with no endorsement." },
+        { q: "Is this guide affiliated with cafés?", a: "No. It is an independent guide with no endorsement." },
       ],
     },
   },
@@ -1456,14 +1456,14 @@ const batchAC: Record<string, { id: TopicContent; en: TopicContent }> = {
   "kuliner-khas-jambi-tradisional": {
     id: {
       metaTitle: "Kuliner Khas Jambi Tradisional Dekat Tugu Keris",
-      metaDescription: "Masakan tradisional khas Jambi di sekitar Tugu Keris Siginjai: tempoyak, gulai patin, pendap, dan lainnya. Panduan kategori nirlaba, tanpa rekomendasi merek.",
+      metaDescription: "Masakan tradisional khas Jambi di sekitar Tugu Keris Siginjai: tempoyak, gulai patin, pendap, dan lainnya. Panduan kategori independen, tanpa rekomendasi merek.",
       h1: "Kuliner Khas Jambi Tradisional",
       lead: "Masakan tradisional Jambi kaya cita rasa dan diwariskan lintas generasi. Panduan ini merangkum kategorinya di sekitar monumen tanpa menyebut merek warung.",
       facts: [
         { label: "CITA RASA", value: "Tradisional" },
         { label: "RAGAM", value: "Masakan rumahan" },
         { label: "KAWASAN", value: "Kota Baru" },
-        { label: "STATUS", value: "Nirlaba" },
+        { label: "STATUS", value: "Independen" },
       ],
       sections: [
         {
@@ -1493,19 +1493,19 @@ const batchAC: Record<string, { id: TopicContent; en: TopicContent }> = {
         { q: "Apa masakan tradisional Jambi?", a: "Antara lain tempoyak, gulai ikan patin, ikan baung, dan pendap—cita rasa lokal khas." },
         { q: "Di mana mencoba di dekat monumen?", a: "Kedai di sekitar pusat kota menyajikan masakan rumahan. Panduan tidak menunjuk satu alamat." },
         { q: "Apakah halal?", a: "Masakan setempat umumnya halal; panduan tidak memverifikasi satu per satu. Konfirmasikan di tempat." },
-        { q: "Apakah panduan berafiliasi?", a: "Tidak. Panduan nirlaba independen tanpa endorsement." },
+        { q: "Apakah panduan berafiliasi?", a: "Tidak. Panduan independen tanpa endorsement." },
       ],
     },
     en: {
       metaTitle: "Traditional Jambi Cuisine Near Keris Siginjai Monument",
-      metaDescription: "Traditional Jambi dishes around Keris Siginjai Monument: tempoyak, gulai patin, pendap, and more. A non-profit category guide, no brand endorsement.",
+      metaDescription: "Traditional Jambi dishes around Keris Siginjai Monument: tempoyak, gulai patin, pendap, and more. An independent category guide, no brand endorsement.",
       h1: "Traditional Jambi Cuisine",
       lead: "Traditional Jambi cooking is rich in flavour and passed across generations. This guide summarises the categories around the monument without naming specific warung.",
       facts: [
         { label: "FLAVOUR", value: "Traditional" },
         { label: "VARIETY", value: "Home cooking" },
         { label: "AREA", value: "Kota Baru" },
-        { label: "STATUS", value: "Non-profit" },
+        { label: "STATUS", value: "Independent" },
       ],
       sections: [
         {
@@ -1535,7 +1535,7 @@ const batchAC: Record<string, { id: TopicContent; en: TopicContent }> = {
         { q: "What is traditional Jambi food?", a: "Includes tempoyak, gulai ikan patin, ikan baung, and pendap—distinct local flavours." },
         { q: "Where to try near the monument?", a: "Shops around the city centre serve home cooking. The guide points to no single address." },
         { q: "Is it halal?", a: "Local food is generally halal; the guide does not verify each one. Confirm on site." },
-        { q: "Is this guide affiliated?", a: "No. Independent non-profit guide with no endorsement." },
+        { q: "Is this guide affiliated?", a: "No. Independent guide with no endorsement." },
       ],
     },
   },
@@ -1544,14 +1544,14 @@ const batchAC: Record<string, { id: TopicContent; en: TopicContent }> = {
   "jajanan-pasar-street-food": {
     id: {
       metaTitle: "Jajanan Pasar & Street Food Dekat Tugu Keris Jambi",
-      metaDescription: "Jajanan pasar dan street food di sekitar Tugu Keris Siginjai: kategori camilan, pasar tradisional, dan arah umum. Panduan nirlaba tanpa rekomendasi merek.",
+      metaDescription: "Jajanan pasar dan street food di sekitar Tugu Keris Siginjai: kategori camilan, pasar tradisional, dan arah umum. Panduan independen tanpa rekomendasi merek.",
       h1: "Jajanan Pasar & Street Food di Sekitar Tugu",
       lead: "Camilan dan street food menjadi bagian dari ritual harian warga Jambi. Panduan ini merangkum kategorinya dan arah ke pasar tradisional tanpa menyebut merek.",
       facts: [
         { label: "JENIS", value: "Camilan" },
         { label: "LOKASI", value: "Pasar & jalan" },
         { label: "KAWASAN", value: "Kota Baru" },
-        { label: "STATUS", value: "Nirlaba" },
+        { label: "STATUS", value: "Independen" },
       ],
       sections: [
         {
@@ -1581,19 +1581,19 @@ const batchAC: Record<string, { id: TopicContent; en: TopicContent }> = {
         { q: "Apa jajanan khas di sini?", a: "Gorengan, kue tradisional, dan minuman ringan di pasar serta tepi jalan." },
         { q: "Di mana pasar tradisional?", a: "Pasar di pusat kota menyediakan jajanan. Panduan tidak menunjuk satu nama pasar wajib." },
         { q: "Aman untuk dicoba?", a: "Umumnya aman; pilih yang hangat dan bersih. Jaga kebersihan pribadi." },
-        { q: "Apakah panduan berafiliasi?", a: "Tidak. Panduan nirlaba tanpa endorsement penjual." },
+        { q: "Apakah panduan berafiliasi?", a: "Tidak. Panduan independen tanpa endorsement penjual." },
       ],
     },
     en: {
       metaTitle: "Market Snacks & Street Food Near Keris Siginjai Monument Jambi",
-      metaDescription: "Market snacks and street food around Keris Siginjai Monument: snack categories, traditional markets, and general directions. Non-profit guide, no brand endorsement.",
+      metaDescription: "Market snacks and street food around Keris Siginjai Monument: snack categories, traditional markets, and general directions. Independent guide, no brand endorsement.",
       h1: "Market Snacks & Street Food Around the Monument",
       lead: "Snacks and street food are part of Jambi residents' daily rhythm. This guide summarises the categories and directions to traditional markets without naming brands.",
       facts: [
         { label: "TYPE", value: "Snacks" },
         { label: "LOCATION", value: "Markets & streets" },
         { label: "AREA", value: "Kota Baru" },
-        { label: "STATUS", value: "Non-profit" },
+        { label: "STATUS", value: "Independent" },
       ],
       sections: [
         {
@@ -1623,7 +1623,7 @@ const batchAC: Record<string, { id: TopicContent; en: TopicContent }> = {
         { q: "What local snacks are here?", a: "Fried foods, traditional cakes, and light drinks at markets and roadside." },
         { q: "Where is the traditional market?", a: "Markets in the city centre offer snacks. The guide points to no required market name." },
         { q: "Safe to try?", a: "Generally safe; pick warm and clean items. Keep personal hygiene." },
-        { q: "Is this guide affiliated?", a: "No. Non-profit guide with no vendor endorsement." },
+        { q: "Is this guide affiliated?", a: "No. Independent guide with no vendor endorsement." },
       ],
     },
   },
@@ -1632,14 +1632,14 @@ const batchAC: Record<string, { id: TopicContent; en: TopicContent }> = {
   "sarapan-pagi-dekat-tugu": {
     id: {
       metaTitle: "Tempat Sarapan Pagi Dekat Tugu Keris Siginjai Jambi",
-      metaDescription: "Sarapan pagi di sekitar Tugu Keris Siginjai, Kota Baru: kategori sarapan Jambi seperti nasi gemuk, soto, dan arah umum. Panduan nirlaba tanpa merek.",
+      metaDescription: "Sarapan pagi di sekitar Tugu Keris Siginjai, Kota Baru: kategori sarapan Jambi seperti nasi gemuk, soto, dan arah umum. Panduan independen tanpa merek.",
       h1: "Sarapan Pagi di Sekitar Tugu Keris",
       lead: "Pagi hari adalah waktu tepat menikmati sarapan khas sebelum monumen ramai. Panduan ini merangkum kategori sarapan Jambi dan arah umum tanpa menyebut warung tertentu.",
       facts: [
         { label: "WAKTU", value: "Pagi" },
         { label: "RAGAM", value: "Sarapan lokal" },
         { label: "KAWASAN", value: "Kota Baru" },
-        { label: "STATUS", value: "Nirlaba" },
+        { label: "STATUS", value: "Independen" },
       ],
       sections: [
         {
@@ -1669,19 +1669,19 @@ const batchAC: Record<string, { id: TopicContent; en: TopicContent }> = {
         { q: "Apa sarapan khas Jambi?", a: "Nasi gemuk, soto, dan roti pendamping—mudah ditemukan pagi hari." },
         { q: "Di mana sarapan dekat monumen?", a: "Kedai sarapan di sekitar Kota Baru dan pusat kota. Panduan tidak menunjuk satu alamat." },
         { q: "Jam berapa terbaik?", a: "Pagi lebih awal agar nyaman dan monumen sepi. Jam bervariasi; konfirmasikan di lokasi." },
-        { q: "Apakah panduan berafiliasi?", a: "Tidak. Panduan nirlaba tanpa endorsement." },
+        { q: "Apakah panduan berafiliasi?", a: "Tidak. Panduan independen tanpa endorsement." },
       ],
     },
     en: {
       metaTitle: "Breakfast Spots Near Keris Siginjai Monument Jambi",
-      metaDescription: "Morning breakfast around Keris Siginjai Monument, Kota Baru: Jambi breakfast categories like nasi gemuk, soto, and general directions. Non-profit guide, no brands.",
+      metaDescription: "Morning breakfast around Keris Siginjai Monument, Kota Baru: Jambi breakfast categories like nasi gemuk, soto, and general directions. Independent guide, no brands.",
       h1: "Breakfast Around the Keris Monument",
       lead: "Morning is the right time for local breakfast before the monument gets busy. This guide summarises Jambi breakfast categories and general directions without naming specific warung.",
       facts: [
         { label: "TIME", value: "Morning" },
         { label: "VARIETY", value: "Local breakfast" },
         { label: "AREA", value: "Kota Baru" },
-        { label: "STATUS", value: "Non-profit" },
+        { label: "STATUS", value: "Independent" },
       ],
       sections: [
         {
@@ -1711,7 +1711,7 @@ const batchAC: Record<string, { id: TopicContent; en: TopicContent }> = {
         { q: "What is Jambi breakfast?", a: "Nasi gemuk, soto, and accompanying bread—easy to find in the morning." },
         { q: "Where to breakfast near the monument?", a: "Breakfast shops around Kota Baru and the city centre. The guide points to no single address." },
         { q: "Best time?", a: "Earlier morning for comfort and an empty monument. Hours vary; confirm on site." },
-        { q: "Is this guide affiliated?", a: "No. Non-profit guide with no endorsement." },
+        { q: "Is this guide affiliated?", a: "No. Independent guide with no endorsement." },
       ],
     },
   },
@@ -1720,14 +1720,14 @@ const batchAC: Record<string, { id: TopicContent; en: TopicContent }> = {
   "cafe-nyaman-bersantai": {
     id: {
       metaTitle: "Cafe Nyaman untuk Bersantai Dekat Tugu Keris Jambi",
-      metaDescription: "Cafe nyaman bersantai di sekitar Tugu Keris Siginjai, Kota Baru: kategori cafe, suasana, dan waktu. Panduan nirlaba tanpa rekomendasi merek.",
+      metaDescription: "Cafe nyaman bersantai di sekitar Tugu Keris Siginjai, Kota Baru: kategori cafe, suasana, dan waktu. Panduan independen tanpa rekomendasi merek.",
       h1: "Cafe Nyaman untuk Bersantai",
       lead: "Setelah mengunjungi monumen, cafe di Kota Baru menjadi tempat menarik napas sejenak. Panduan ini memaparkan kategori cafe dan suasana umum tanpa menyebut nama.",
       facts: [
         { label: "SUASANA", value: "Bersantai" },
         { label: "JENIS", value: "Cafe" },
         { label: "KAWASAN", value: "Kota Baru" },
-        { label: "STATUS", value: "Nirlaba" },
+        { label: "STATUS", value: "Independen" },
       ],
       sections: [
         {
@@ -1757,19 +1757,19 @@ const batchAC: Record<string, { id: TopicContent; en: TopicContent }> = {
         { q: "Di mana cafe nyaman di sini?", a: "Menyebar di koridor Kota Baru sekitar Paal Lima. Gunakan kategori 'cafe' sebagai arah." },
         { q: "Kapan paling nyaman?", a: "Sore hingga malam untuk suasana hidup; pagi untuk ketenangan." },
         { q: "Apakah cocok untuk kerja?", a: "Beberapa cafe menyediakan ruang duduk lebih lama. Konfirmasikan fasilitas di tempat." },
-        { q: "Apakah panduan berafiliasi?", a: "Tidak. Panduan nirlaba tanpa endorsement." },
+        { q: "Apakah panduan berafiliasi?", a: "Tidak. Panduan independen tanpa endorsement." },
       ],
     },
     en: {
       metaTitle: "Cozy Cafés to Relax Near Keris Siginjai Monument Jambi",
-      metaDescription: "Cozy relaxation cafés around Keris Siginjai Monument, Kota Baru: café categories, atmosphere, and timing. Non-profit guide, no brand endorsement.",
+      metaDescription: "Cozy relaxation cafés around Keris Siginjai Monument, Kota Baru: café categories, atmosphere, and timing. Independent guide, no brand endorsement.",
       h1: "Cozy Cafés to Relax",
       lead: "After visiting the monument, cafés in Kota Baru are a place to pause. This guide outlines café categories and general atmosphere without naming any.",
       facts: [
         { label: "MOOD", value: "Relaxing" },
         { label: "TYPE", value: "Café" },
         { label: "AREA", value: "Kota Baru" },
-        { label: "STATUS", value: "Non-profit" },
+        { label: "STATUS", value: "Independent" },
       ],
       sections: [
         {
@@ -1799,7 +1799,7 @@ const batchAC: Record<string, { id: TopicContent; en: TopicContent }> = {
         { q: "Where are cozy cafés here?", a: "Spread across Kota Baru corridors around Paal Lima. Use the 'café' category as direction." },
         { q: "When is most comfortable?", a: "Late afternoon to night for lively mood; morning for calm." },
         { q: "Good for working?", a: "Some cafés offer longer seating. Confirm facilities on site." },
-        { q: "Is this guide affiliated?", a: "No. Non-profit guide with no endorsement." },
+        { q: "Is this guide affiliated?", a: "No. Independent guide with no endorsement." },
       ],
     },
   },
@@ -1808,14 +1808,14 @@ const batchAC: Record<string, { id: TopicContent; en: TopicContent }> = {
   "kuliner-halal-ramah-keluarga": {
     id: {
       metaTitle: "Kuliner Halal Ramah Keluarga Dekat Tugu Keris Jambi",
-      metaDescription: "Pilihan kuliner halal ramah keluarga di sekitar Tugu Keris Siginjai: kategori makanan, tips memilih, dan arah umum. Panduan nirlaba tanpa rekomendasi merek.",
+      metaDescription: "Pilihan kuliner halal ramah keluarga di sekitar Tugu Keris Siginjai: kategori makanan, tips memilih, dan arah umum. Panduan independen tanpa rekomendasi merek.",
       h1: "Kuliner Halal Ramah Keluarga",
       lead: "Berkeluarga mencari makan di Kota Baru lebih mudah dengan menyesuaikan kategori halal dan tempat duduk nyaman. Panduan ini merangkum pilihannya tanpa menyebut merek.",
       facts: [
         { label: "COCOK", value: "Keluarga" },
         { label: "JENIS", value: "Halal" },
         { label: "KAWASAN", value: "Kota Baru" },
-        { label: "STATUS", value: "Nirlaba" },
+        { label: "STATUS", value: "Independen" },
       ],
       sections: [
         {
@@ -1845,19 +1845,19 @@ const batchAC: Record<string, { id: TopicContent; en: TopicContent }> = {
         { q: "Apakah makanan di sini halal?", a: "Masakan setempat umumnya halal. Panduan tidak memverifikasi satu per satu; konfirmasikan di tempat." },
         { q: "Cocok untuk anak?", a: "Ya, pilih hidangan tidak pedas dan tempat nyaman. Monumen juga ramah kunjungan singkat keluarga." },
         { q: "Di mana mencari dekat monumen?", a: "Kedai di sekitar Kota Baru dan pusat kota. Panduan tidak menunjuk satu alamat." },
-        { q: "Apakah panduan berafiliasi?", a: "Tidak. Panduan nirlaba tanpa endorsement." },
+        { q: "Apakah panduan berafiliasi?", a: "Tidak. Panduan independen tanpa endorsement." },
       ],
     },
     en: {
       metaTitle: "Halal Family-Friendly Food Near Keris Siginjai Monument Jambi",
-      metaDescription: "Halal family-friendly food choices around Keris Siginjai Monument: food categories, choosing tips, and general directions. Non-profit guide, no brand endorsement.",
+      metaDescription: "Halal family-friendly food choices around Keris Siginjai Monument: food categories, choosing tips, and general directions. Independent guide, no brand endorsement.",
       h1: "Halal Family-Friendly Food",
       lead: "Eating out with family in Kota Baru is easier by matching halal categories and comfortable seating. This guide summarises the choices without naming brands.",
       facts: [
         { label: "FITS", value: "Family" },
         { label: "TYPE", value: "Halal" },
         { label: "AREA", value: "Kota Baru" },
-        { label: "STATUS", value: "Non-profit" },
+        { label: "STATUS", value: "Independent" },
       ],
       sections: [
         {
@@ -1887,7 +1887,7 @@ const batchAC: Record<string, { id: TopicContent; en: TopicContent }> = {
         { q: "Is the food here halal?", a: "Local food is generally halal. The guide does not verify each; confirm on site." },
         { q: "Good for children?", a: "Yes, pick mild dishes and comfortable places. The monument also suits short family visits." },
         { q: "Where to find near the monument?", a: "Shops around Kota Baru and city centre. The guide points to no single address." },
-        { q: "Is this guide affiliated?", a: "No. Non-profit guide with no endorsement." },
+        { q: "Is this guide affiliated?", a: "No. Independent guide with no endorsement." },
       ],
     },
   },
@@ -1896,14 +1896,14 @@ const batchAC: Record<string, { id: TopicContent; en: TopicContent }> = {
   "nongkrong-anak-muda": {
     id: {
       metaTitle: "Tempat Nongkrong Anak Muda Dekat Tugu Keris Jambi",
-      metaDescription: "Tempat nongkrong anak muda di sekitar Tugu Keris Siginjai: cafe, kedai kopi, dan suasana malam. Panduan nirlaba tanpa rekomendasi merek.",
+      metaDescription: "Tempat nongkrong anak muda di sekitar Tugu Keris Siginjai: cafe, kedai kopi, dan suasana malam. Panduan independen tanpa rekomendasi merek.",
       h1: "Tempat Nongkrong Anak Muda",
       lead: "Anak muda Jambi menjadikan kedai kopi dan cafe di Kota Baru sebagai ruang nongkrong. Panduan ini memaparkan kategorinya dan suasana umum tanpa menyebut nama.",
       facts: [
         { label: "SUASANA", value: "Nongkrong" },
         { label: "JENIS", value: "Kopi & cafe" },
         { label: "KAWASAN", value: "Kota Baru" },
-        { label: "STATUS", value: "Nirlaba" },
+        { label: "STATUS", value: "Independen" },
       ],
       sections: [
         {
@@ -1933,19 +1933,19 @@ const batchAC: Record<string, { id: TopicContent; en: TopicContent }> = {
         { q: "Di mana anak muda nongkrong?", a: "Kedai kopi dan cafe di koridor Kota Baru sekitar Paal Lima. Gunakan kategori sebagai arah." },
         { q: "Kapan ramai?", a: "Sore hingga malam, terutama akhir pekan. Jam bervariasi; konfirmasikan di lokasi." },
         { q: "Apakah ada wifi umum?", a: "Beberapa cafe menyediakan koneksi. Konfirmasikan fasilitas di tempat." },
-        { q: "Apakah panduan berafiliasi?", a: "Tidak. Panduan nirlaba tanpa endorsement." },
+        { q: "Apakah panduan berafiliasi?", a: "Tidak. Panduan independen tanpa endorsement." },
       ],
     },
     en: {
       metaTitle: "Youth Hangout Spots Near Keris Siginjai Monument Jambi",
-      metaDescription: "Youth hangout spots around Keris Siginjai Monument: cafés, coffee shops, and night atmosphere. Non-profit guide, no brand endorsement.",
+      metaDescription: "Youth hangout spots around Keris Siginjai Monument: cafés, coffee shops, and night atmosphere. Independent guide, no brand endorsement.",
       h1: "Youth Hangout Spots",
       lead: "Jambi youth use coffee shops and cafés in Kota Baru as hangout spaces. This guide outlines the categories and general atmosphere without naming places.",
       facts: [
         { label: "MOOD", value: "Hangout" },
         { label: "TYPE", value: "Coffee & cafés" },
         { label: "AREA", value: "Kota Baru" },
-        { label: "STATUS", value: "Non-profit" },
+        { label: "STATUS", value: "Independent" },
       ],
       sections: [
         {
@@ -1975,7 +1975,7 @@ const batchAC: Record<string, { id: TopicContent; en: TopicContent }> = {
         { q: "Where do youth hang out?", a: "Coffee shops and cafés on Kota Baru corridors around Paal Lima. Use categories as direction." },
         { q: "When is it busy?", a: "Late afternoon to night, especially weekends. Hours vary; confirm on site." },
         { q: "Is there public wifi?", a: "Some cafés offer connection. Confirm facilities on site." },
-        { q: "Is this guide affiliated?", a: "No. Non-profit guide with no endorsement." },
+        { q: "Is this guide affiliated?", a: "No. Independent guide with no endorsement." },
       ],
     },
   },
@@ -1984,14 +1984,14 @@ const batchAC: Record<string, { id: TopicContent; en: TopicContent }> = {
   "kuliner-murah-meriah": {
     id: {
       metaTitle: "Kuliner Murah Meriah Dekat Tugu Keris Siginjai Jambi",
-      metaDescription: "Kuliner murah meriah di sekitar Tugu Keris Siginjai: kategori makanan terjangkau, tips hemat, dan arah umum. Panduan nirlaba tanpa rekomendasi merek.",
+      metaDescription: "Kuliner murah meriah di sekitar Tugu Keris Siginjai: kategori makanan terjangkau, tips hemat, dan arah umum. Panduan independen tanpa rekomendasi merek.",
       h1: "Kuliner Murah Meriah di Sekitar Tugu",
       lead: "Menikmati makan khas Jambi tak harus mahal. Panduan ini merangkum kategori terjangkau di sekitar monumen dan tips hemat tanpa menyebut merek.",
       facts: [
         { label: "HARGA", value: "Terjangkau" },
         { label: "RAGAM", value: "Makanan harian" },
         { label: "KAWASAN", value: "Kota Baru" },
-        { label: "STATUS", value: "Nirlaba" },
+        { label: "STATUS", value: "Independen" },
       ],
       sections: [
         {
@@ -2021,19 +2021,19 @@ const batchAC: Record<string, { id: TopicContent; en: TopicContent }> = {
         { q: "Di mana makan murah dekat sini?", a: "Warung dan jajanan pasar di sekitar pusat kota. Panduan tidak menunjuk satu alamat." },
         { q: "Apakah pagi lebih murah?", a: "Sering ya untuk hidangan pokok sederhana. Harga bervariasi; konfirmasikan di lokasi." },
         { q: "Cara hindari harga wisatawan?", a: "Pilih warung lokal dan tanya warga arah umum; hindari tempat dengan markup jelas." },
-        { q: "Apakah panduan berafiliasi?", a: "Tidak. Panduan nirlaba tanpa endorsement." },
+        { q: "Apakah panduan berafiliasi?", a: "Tidak. Panduan independen tanpa endorsement." },
       ],
     },
     en: {
       metaTitle: "Affordable Food Near Keris Siginjai Monument Jambi",
-      metaDescription: "Affordable food around Keris Siginjai Monument: budget meal categories, saving tips, and general directions. Non-profit guide, no brand endorsement.",
+      metaDescription: "Affordable food around Keris Siginjai Monument: budget meal categories, saving tips, and general directions. Independent guide, no brand endorsement.",
       h1: "Affordable Food Around the Monument",
       lead: "Enjoying Jambi food need not be expensive. This guide summarises budget categories around the monument and saving tips without naming brands.",
       facts: [
         { label: "PRICE", value: "Affordable" },
         { label: "VARIETY", value: "Daily food" },
         { label: "AREA", value: "Kota Baru" },
-        { label: "STATUS", value: "Non-profit" },
+        { label: "STATUS", value: "Independent" },
       ],
       sections: [
         {
@@ -2063,7 +2063,7 @@ const batchAC: Record<string, { id: TopicContent; en: TopicContent }> = {
         { q: "Where is cheap food near here?", a: "Warung and market snacks around the city centre. The guide points to no single address." },
         { q: "Is morning cheaper?", a: "Often yes for simple staples. Prices vary; confirm on site." },
         { q: "How to avoid tourist prices?", a: "Pick local warung and ask residents for directions; avoid clearly marked-up places." },
-        { q: "Is this guide affiliated?", a: "No. Non-profit guide with no endorsement." },
+        { q: "Is this guide affiliated?", a: "No. Independent guide with no endorsement." },
       ],
     },
   },
@@ -2075,14 +2075,14 @@ const batchD: Record<string, { id: TopicContent; en: TopicContent }> = {
   "destinasi-wisata-terdekat": {
     id: {
       metaTitle: "Destinasi Wisata Terdekat dari Tugu Keris Siginjai Jambi",
-      metaDescription: "Kategori destinasi wisata di sekitar Tugu Keris Siginjai: danau kota, taman, dan situs bersejarah. Panduan nirlaba dengan arah umum, tanpa rekomendasi komersial.",
+      metaDescription: "Kategori destinasi wisata di sekitar Tugu Keris Siginjai: danau kota, taman, dan situs bersejarah. Panduan independen dengan arah umum, tanpa rekomendasi komersial.",
       h1: "Destinasi Wisata Terdekat dari Tugu Keris",
       lead: "Berangkat dari monumen di Kota Baru, beberapa destinasi Jambi berada dalam jarak tempuh wajar. Panduan merangkum kategorinya dan arah umum tanpa menunjuk satu tempat sebagai 'wajib'.",
       facts: [
         { label: "JARAK", value: "Bervariasi" },
         { label: "KATEGORI", value: "Alam & budaya" },
         { label: "KAWASAN", value: "Kota Jambi" },
-        { label: "STATUS", value: "Nirlaba" },
+        { label: "STATUS", value: "Independen" },
       ],
       sections: [
         {
@@ -2106,19 +2106,19 @@ const batchD: Record<string, { id: TopicContent; en: TopicContent }> = {
         { q: "Apa destinasi dekat monumen?", a: "Kategori danau kota, taman, dan ruang publik di Kota Baru. Panduan tak menunjuk satu alamat wajib." },
         { q: "Apakah ada situs bersejarah?", a: "Kompleks candi berada di luar kota. Ini destinasi seharian, bukan sekadar lewat." },
         { q: "Sejauh apa destinasi ini?", a: "Bervariasi—pusat kota dekat, situs candi lebih jauh. Konfirmasikan rute di peta resmi." },
-        { q: "Apakah panduan berafiliasi?", a: "Tidak. Panduan nirlaba tanpa endorsement." },
+        { q: "Apakah panduan berafiliasi?", a: "Tidak. Panduan independen tanpa endorsement." },
       ],
     },
     en: {
       metaTitle: "Nearby Attractions from Keris Siginjai Monument Jambi",
-      metaDescription: "Categories of attractions around Keris Siginjai Monument: city lake, parks, and historical sites. A non-profit guide with general directions, no commercial picks.",
+      metaDescription: "Categories of attractions around Keris Siginjai Monument: city lake, parks, and historical sites. An independent guide with general directions, no commercial picks.",
       h1: "Nearby Attractions from the Keris Monument",
       lead: "Starting from the monument in Kota Baru, several Jambi attractions sit within a reasonable drive. This guide summarises the categories and general directions without naming one place as 'must-visit'.",
       facts: [
         { label: "DISTANCE", value: "Varies" },
         { label: "CATEGORY", value: "Nature & culture" },
         { label: "AREA", value: "Jambi City" },
-        { label: "STATUS", value: "Non-profit" },
+        { label: "STATUS", value: "Independent" },
       ],
       sections: [
         {
@@ -2142,7 +2142,7 @@ const batchD: Record<string, { id: TopicContent; en: TopicContent }> = {
         { q: "What is near the monument?", a: "Categories of city lake, parks, and public spaces in Kota Baru. The guide points to no single required address." },
         { q: "Are there historical sites?", a: "Temple complexes lie outside the city—a full-day trip, not a quick stop." },
         { q: "How far are these places?", a: "Varies—city centre is close, temple sites farther. Confirm the route on an official map." },
-        { q: "Is this guide affiliated?", a: "No. A non-profit guide with no endorsement." },
+        { q: "Is this guide affiliated?", a: "No. An independent guide with no endorsement." },
       ],
     },
   },
@@ -2151,14 +2151,14 @@ const batchD: Record<string, { id: TopicContent; en: TopicContent }> = {
   "itinerary-1-hari": {
     id: {
       metaTitle: "Itinerary 1 Hari di Sekitar Tugu Keris Siginjai Jambi",
-      metaDescription: "Contoh rencana sehari keliling Kota Baru dan Tugu Keris Siginjai: pagi monumen, siang kuliner, sore ruang publik. Panduan nirlaba, bukan paket wisata.",
+      metaDescription: "Contoh rencana sehari keliling Kota Baru dan Tugu Keris Siginjai: pagi monumen, siang kuliner, sore ruang publik. Panduan independen, bukan paket wisata.",
       h1: "Itinerary Satu Hari di Sekitar Monumen",
       lead: "Rencana ini memadukan monumen, jalan Kota Baru, kuliner khas, dan ruang publik dalam satu hari santai. Tanpa paket berbayar, hanya arah umum.",
       facts: [
         { label: "DURASI", value: "~1 hari" },
         { label: "GAYA", value: "Santai" },
         { label: "KAWASAN", value: "Kota Baru" },
-        { label: "STATUS", value: "Nirlaba" },
+        { label: "STATUS", value: "Independen" },
       ],
       sections: [
         {
@@ -2182,19 +2182,19 @@ const batchD: Record<string, { id: TopicContent; en: TopicContent }> = {
         { q: "Bisakah satu hari cukup?", a: "Ya, monumen dan Kota Baru padat namun dekat. Situs candi butuh hari terpisah." },
         { q: "Kapan waktu terbaik?", a: "Pagi hingga sore. Hindari tengah hari terik bila peka cuaca." },
         { q: "Perlu pemandu?", a: "Tidak. Panduan mandiri; gunakan peta umum sebagai arah." },
-        { q: "Apakah ini paket berbayar?", a: "Bukan. Panduan nirlaba tanpa paket atau endorsement." },
+        { q: "Apakah ini paket berbayar?", a: "Bukan. Panduan independen tanpa paket atau endorsement." },
       ],
     },
     en: {
       metaTitle: "One-Day Itinerary Around Keris Siginjai Monument Jambi",
-      metaDescription: "A sample full-day plan around Kota Baru and Keris Siginjai Monument: monument in the morning, local food at midday, public spaces in the afternoon. A non-profit guide, not a tour package.",
+      metaDescription: "A sample full-day plan around Kota Baru and Keris Siginjai Monument: monument in the morning, local food at midday, public spaces in the afternoon. An independent guide, not a tour package.",
       h1: "One-Day Itinerary Around the Monument",
       lead: "This plan blends the monument, Kota Baru streets, local food, and public spaces into one relaxed day. No paid package—just general directions.",
       facts: [
         { label: "DURATION", value: "~1 day" },
         { label: "STYLE", value: "Relaxed" },
         { label: "AREA", value: "Kota Baru" },
-        { label: "STATUS", value: "Non-profit" },
+        { label: "STATUS", value: "Independent" },
       ],
       sections: [
         {
@@ -2218,7 +2218,7 @@ const batchD: Record<string, { id: TopicContent; en: TopicContent }> = {
         { q: "Is one day enough?", a: "Yes—the monument and Kota Baru are compact and close. Temple sites need a separate day." },
         { q: "When is the best time?", a: "Morning to afternoon. Avoid the harsh midday sun if weather-sensitive." },
         { q: "Do I need a guide?", a: "No. Self-guided; use a general map for orientation." },
-        { q: "Is this a paid package?", a: "No. A non-profit guide with no package or endorsement." },
+        { q: "Is this a paid package?", a: "No. An independent guide with no package or endorsement." },
       ],
     },
   },
@@ -2227,14 +2227,14 @@ const batchD: Record<string, { id: TopicContent; en: TopicContent }> = {
   "itinerary-setengah-hari": {
     id: {
       metaTitle: "Itinerary Setengah Hari di Sekitar Tugu Keris Siginjai Jambi",
-      metaDescription: "Rencana separuh hari keliling monumen dan Kota Baru: monumen, jalan kaki, kuliner singkat. Panduan nirlaba tanpa paket.",
+      metaDescription: "Rencana separuh hari keliling monumen dan Kota Baru: monumen, jalan kaki, kuliner singkat. Panduan independen tanpa paket.",
       h1: "Itinerary Setengah Hari di Sekitar Monumen",
       lead: "Punya waktu terbatas? Rencana ini fokus pada monumen dan koridor Kota Baru dalam separuh hari, cocok sebelum atau sesudah urusan.",
       facts: [
         { label: "DURASI", value: "~3–4 jam" },
         { label: "GAYA", value: "Singkat" },
         { label: "KAWASAN", value: "Kota Baru" },
-        { label: "STATUS", value: "Nirlaba" },
+        { label: "STATUS", value: "Independen" },
       ],
       sections: [
         {
@@ -2258,19 +2258,19 @@ const batchD: Record<string, { id: TopicContent; en: TopicContent }> = {
         { q: "Cukup 3–4 jam?", a: "Untuk monumen dan Kota Baru, cukup. Destinasi luar kota butuh waktu lebih." },
         { q: "Bisa pagi atau sore?", a: "Bisa keduanya. Pagi nyaman untuk foto; sore untuk santai." },
         { q: "Ramah anak?", a: "Ya, jalan datar di sekitar monumen ramah keluarga." },
-        { q: "Apakah berafiliasi?", a: "Tidak. Panduan nirlaba." },
+        { q: "Apakah berafiliasi?", a: "Tidak. Panduan independen." },
       ],
     },
     en: {
       metaTitle: "Half-Day Itinerary Around Keris Siginjai Monument Jambi",
-      metaDescription: "A half-day plan around the monument and Kota Baru: monument, a short walk, quick local food. A non-profit guide with no package.",
+      metaDescription: "A half-day plan around the monument and Kota Baru: monument, a short walk, quick local food. An independent guide with no package.",
       h1: "Half-Day Itinerary Around the Monument",
       lead: "Short on time? This plan focuses on the monument and Kota Baru corridor in half a day—handy before or after errands.",
       facts: [
         { label: "DURATION", value: "~3–4 hours" },
         { label: "STYLE", value: "Short" },
         { label: "AREA", value: "Kota Baru" },
-        { label: "STATUS", value: "Non-profit" },
+        { label: "STATUS", value: "Independent" },
       ],
       sections: [
         {
@@ -2294,7 +2294,7 @@ const batchD: Record<string, { id: TopicContent; en: TopicContent }> = {
         { q: "Is 3–4 hours enough?", a: "For the monument and Kota Baru, yes. Out-of-town spots need more time." },
         { q: "Morning or afternoon?", a: "Either works. Morning is good for photos; afternoon for relaxing." },
         { q: "Family-friendly?", a: "Yes—the flat paths around the monument suit families." },
-        { q: "Is this affiliated?", a: "No. A non-profit guide." },
+        { q: "Is this affiliated?", a: "No. An independent guide." },
       ],
     },
   },
@@ -2303,14 +2303,14 @@ const batchD: Record<string, { id: TopicContent; en: TopicContent }> = {
   "mall-pasar-tradisional": {
     id: {
       metaTitle: "Mall & Pasar Tradisional Dekat Tugu Keris Siginjai Jambi",
-      metaDescription: "Kategori belanja di sekitar Tugu Keris Siginjai: pasar tradisional dan pusat perbelanjaan umum. Panduan nirlaba, tanpa sebut merek.",
+      metaDescription: "Kategori belanja di sekitar Tugu Keris Siginjai: pasar tradisional dan pusat perbelanjaan umum. Panduan independen, tanpa sebut merek.",
       h1: "Mall & Pasar Tradisional di Sekitar Tugu",
       lead: "Untuk belanja harian atau oleh-oleh, Kota Baru punya kategori pasar tradisional dan pusat perbelanjaan umum. Panduan menyebut kategori, bukan satu merek.",
       facts: [
         { label: "KATEGORI", value: "Pasar & mall" },
         { label: "KAWASAN", value: "Kota Baru" },
         { label: "JENIS", value: "Harian & oleh-oleh" },
-        { label: "STATUS", value: "Nirlaba" },
+        { label: "STATUS", value: "Independen" },
       ],
       sections: [
         {
@@ -2340,19 +2340,19 @@ const batchD: Record<string, { id: TopicContent; en: TopicContent }> = {
         { q: "Di mana belanja dekat sini?", a: "Pasar tradisional dan pusat perbelanjaan umum di Kota Baru. Tidak menunjuk satu tempat." },
         { q: "Ada oleh-oleh khas?", a: "Kategori jajanan pasar dan makanan khas tersedia. Panduan tak menyebut merek." },
         { q: "Aman untuk wisatawan?", a: "Ya, area umum. Konfirmasikan jam operasi di lokasi." },
-        { q: "Apakah panduan berafiliasi?", a: "Tidak. Nirlaba tanpa endorsement." },
+        { q: "Apakah panduan berafiliasi?", a: "Tidak. Panduan independen tanpa endorsement." },
       ],
     },
     en: {
       metaTitle: "Malls & Traditional Markets Near Keris Siginjai Monument Jambi",
-      metaDescription: "Shopping categories around Keris Siginjai Monument: traditional markets and general shopping centres. A non-profit guide, no brand names.",
+      metaDescription: "Shopping categories around Keris Siginjai Monument: traditional markets and general shopping centres. An independent guide, no brand names.",
       h1: "Malls & Traditional Markets Around the Monument",
       lead: "For daily shopping or souvenirs, Kota Baru has traditional markets and general shopping centres. The guide names categories, not one brand.",
       facts: [
         { label: "CATEGORY", value: "Markets & malls" },
         { label: "AREA", value: "Kota Baru" },
         { label: "TYPE", value: "Daily & souvenirs" },
-        { label: "STATUS", value: "Non-profit" },
+        { label: "STATUS", value: "Independent" },
       ],
       sections: [
         {
@@ -2382,7 +2382,7 @@ const batchD: Record<string, { id: TopicContent; en: TopicContent }> = {
         { q: "Where to shop near here?", a: "Traditional markets and general shopping centres in Kota Baru. No single place named." },
         { q: "Are there local souvenirs?", a: "Categories of market snacks and local food exist. The guide names no brand." },
         { q: "Safe for visitors?", a: "Yes, public areas. Confirm opening hours on site." },
-        { q: "Is this guide affiliated?", a: "No. Non-profit with no endorsement." },
+        { q: "Is this guide affiliated?", a: "No. This guide makes no endorsements." },
       ],
     },
   },
@@ -2391,14 +2391,14 @@ const batchD: Record<string, { id: TopicContent; en: TopicContent }> = {
   "aktivitas-malam-hari": {
     id: {
       metaTitle: "Aktivitas Malam Hari di Sekitar Tugu Keris Siginjai Jambi",
-      metaDescription: "Kategori aktivitas malam di sekitar Tugu Keris Siginjai: kuliner malam, nongkrong, jalan kaki santai. Panduan nirlaba tanpa rekomendasi.",
+      metaDescription: "Kategori aktivitas malam di sekitar Tugu Keris Siginjai: kuliner malam, nongkrong, jalan kaki santai. Panduan independen tanpa rekomendasi.",
       h1: "Aktivitas Malam Hari di Sekitar Tugu",
       lead: "Saat hari gelap, koridor Kota Baru tetap punya kategori kuliner malam dan tempat nongkrong. Panduan merangkum pilihan umum tanpa menyebut merek.",
       facts: [
         { label: "WAKTU", value: "Malam" },
         { label: "KATEGORI", value: "Kuliner & nongkrong" },
         { label: "KAWASAN", value: "Kota Baru" },
-        { label: "STATUS", value: "Nirlaba" },
+        { label: "STATUS", value: "Independen" },
       ],
       sections: [
         {
@@ -2428,19 +2428,19 @@ const batchD: Record<string, { id: TopicContent; en: TopicContent }> = {
         { q: "Apa bisa dilakukan malam hari?", a: "Kuliner malam dan nongkrong di Kota Baru. Panduan tak menunjuk merek." },
         { q: "Aman berkeliling malam?", a: "Gunakan area ramai dan transportasi daring. Konfirmasikan kondisi setempat." },
         { q: "Warung buka sampai jam berapa?", a: "Bervariasi; panduan tak mematok jam. Cek di lokasi." },
-        { q: "Apakah berafiliasi?", a: "Tidak. Panduan nirlaba." },
+        { q: "Apakah berafiliasi?", a: "Tidak. Panduan independen." },
       ],
     },
     en: {
       metaTitle: "Night Activities Around Keris Siginjai Monument Jambi",
-      metaDescription: "Categories of night activities around Keris Siginjai Monument: night food, hangouts, relaxed walks. A non-profit guide with no recommendations.",
+      metaDescription: "Categories of night activities around Keris Siginjai Monument: night food, hangouts, relaxed walks. An independent guide with no recommendations.",
       h1: "Night Activities Around the Monument",
       lead: "After dark, the Kota Baru corridor still offers night-food categories and hangout spots. The guide summarises common options without naming brands.",
       facts: [
         { label: "TIME", value: "Night" },
         { label: "CATEGORY", value: "Food & hangouts" },
         { label: "AREA", value: "Kota Baru" },
-        { label: "STATUS", value: "Non-profit" },
+        { label: "STATUS", value: "Independent" },
       ],
       sections: [
         {
@@ -2470,7 +2470,7 @@ const batchD: Record<string, { id: TopicContent; en: TopicContent }> = {
         { q: "What can I do at night?", a: "Night food and hangouts in Kota Baru. The guide names no brand." },
         { q: "Safe to walk around at night?", a: "Use busy areas and ride-hailing. Confirm local conditions." },
         { q: "How late are warung open?", a: "Varies; the guide sets no hours. Check on site." },
-        { q: "Is this affiliated?", a: "No. A non-profit guide." },
+        { q: "Is this affiliated?", a: "No. An independent guide." },
       ],
     },
   },
@@ -2479,14 +2479,14 @@ const batchD: Record<string, { id: TopicContent; en: TopicContent }> = {
   "spot-foto-instagramable": {
     id: {
       metaTitle: "Spot Foto Instagramable di Sekitar Tugu Keris Siginjai Jambi",
-      metaDescription: "Kategori spot foto di sekitar Tugu Keris Siginjai: monumen, koridor Kota Baru, ruang publik. Panduan nirlaba tanpa endorse.",
+      metaDescription: "Kategori spot foto di sekitar Tugu Keris Siginjai: monumen, koridor Kota Baru, ruang publik. Panduan independen tanpa endorse.",
       h1: "Spot Foto di Sekitar Tugu Keris",
       lead: "Monumen itu sendiri dan koridor Kota Baru punya sudut foto yang menarik. Panduan merangkum kategori spot tanpa menyebut 'terbaik'.",
       facts: [
         { label: "SUBJEK", value: "Monumen & kota" },
         { label: "WAKTU", value: "Pagi/sore" },
         { label: "KAWASAN", value: "Kota Baru" },
-        { label: "STATUS", value: "Nirlaba" },
+        { label: "STATUS", value: "Independen" },
       ],
       sections: [
         {
@@ -2516,19 +2516,19 @@ const batchD: Record<string, { id: TopicContent; en: TopicContent }> = {
         { q: "Di mana spot foto utama?", a: "Monumen dan koridor Kota Baru. Panduan tak menunjuk satu titik wajib." },
         { q: "Kapan cahaya terbaik?", a: "Pagi dan sore. Hindari tengah hari terik." },
         { q: "Boleh foto malam?", a: "Bisa; monumen sering terang namun cek ketertiban setempat." },
-        { q: "Apakah berafiliasi?", a: "Tidak. Nirlaba tanpa endorsement." },
+        { q: "Apakah berafiliasi?", a: "Tidak. Panduan independen tanpa endorsement." },
       ],
     },
     en: {
       metaTitle: "Photo Spots Around Keris Siginjai Monument Jambi",
-      metaDescription: "Photo-spot categories around Keris Siginjai Monument: the monument, Kota Baru corridor, public spaces. A non-profit guide, no endorsement.",
+      metaDescription: "Photo-spot categories around Keris Siginjai Monument: the monument, Kota Baru corridor, public spaces. An independent guide, no endorsement.",
       h1: "Photo Spots Around the Keris Monument",
       lead: "The monument itself and the Kota Baru corridor have interesting photo corners. The guide summarises spot categories without calling any 'best'.",
       facts: [
         { label: "SUBJECT", value: "Monument & city" },
         { label: "TIME", value: "Morning/evening" },
         { label: "AREA", value: "Kota Baru" },
-        { label: "STATUS", value: "Non-profit" },
+        { label: "STATUS", value: "Independent" },
       ],
       sections: [
         {
@@ -2558,7 +2558,7 @@ const batchD: Record<string, { id: TopicContent; en: TopicContent }> = {
         { q: "Where is the main photo spot?", a: "The monument and Kota Baru corridor. The guide points to no single required point." },
         { q: "When is the best light?", a: "Morning and evening. Avoid the harsh midday sun." },
         { q: "May I photograph at night?", a: "Yes; the monument is often lit, but check local order." },
-        { q: "Is this affiliated?", a: "No. Non-profit with no endorsement." },
+        { q: "Is this affiliated?", a: "No. This guide makes no endorsements." },
       ],
     },
   },
@@ -2567,14 +2567,14 @@ const batchD: Record<string, { id: TopicContent; en: TopicContent }> = {
   "wisata-saat-hujan": {
     id: {
       metaTitle: "Wisata Saat Hujan di Sekitar Tugu Keris Siginjai Jambi",
-      metaDescription: "Opsi wisata saat hujan di sekitar Tugu Keris Siginjai: ruang ber-AC, pasar tertutup, kuliner hangat. Panduan nirlaba tanpa rekomendasi.",
+      metaDescription: "Opsi wisata saat hujan di sekitar Tugu Keris Siginjai: ruang ber-AC, pasar tertutup, kuliner hangat. Panduan independen tanpa rekomendasi.",
       h1: "Wisata Saat Hujan di Sekitar Tugu",
       lead: "Jambi punya musim hujan. Bila hujan, pilih kategori aktivitas tertutup di sekitar Kota Baru: pasar, pusat perbelanjaan, dan kuliner hangat.",
       facts: [
         { label: "KONDISI", value: "Saat hujan" },
         { label: "KATEGORI", value: "Tertutup & hangat" },
         { label: "KAWASAN", value: "Kota Baru" },
-        { label: "STATUS", value: "Nirlaba" },
+        { label: "STATUS", value: "Independen" },
       ],
       sections: [
         {
@@ -2598,19 +2598,19 @@ const batchD: Record<string, { id: TopicContent; en: TopicContent }> = {
         { q: "Bisa wisata saat hujan?", a: "Bisa, pilih ruang tertutup seperti pasar dan pusat perbelanjaan umum." },
         { q: "Aman berjalan saat hujan?", a: "Gunakan area beratap dan hindari genangan. Konfirmasikan cuaca resmi." },
         { q: "Kuliner apa yang cocok?", a: "Kategori makanan hangat di warung sekitar monumen." },
-        { q: "Apakah berafiliasi?", a: "Tidak. Panduan nirlaba." },
+        { q: "Apakah berafiliasi?", a: "Tidak. Panduan independen." },
       ],
     },
     en: {
       metaTitle: "Rainy-Day Visits Around Keris Siginjai Monument Jambi",
-      metaDescription: "Rainy-day options around Keris Siginjai Monument: indoor space, covered markets, warm food. A non-profit guide with no recommendations.",
+      metaDescription: "Rainy-day options around Keris Siginjai Monument: indoor space, covered markets, warm food. An independent guide with no recommendations.",
       h1: "Rainy-Day Visits Around the Monument",
       lead: "Jambi has a rainy season. When it rains, pick covered-activity categories around Kota Baru: markets, shopping centres, and warm food.",
       facts: [
         { label: "CONDITION", value: "When raining" },
         { label: "CATEGORY", value: "Covered & warm" },
         { label: "AREA", value: "Kota Baru" },
-        { label: "STATUS", value: "Non-profit" },
+        { label: "STATUS", value: "Independent" },
       ],
       sections: [
         {
@@ -2634,7 +2634,7 @@ const batchD: Record<string, { id: TopicContent; en: TopicContent }> = {
         { q: "Can I visit in the rain?", a: "Yes—pick covered spaces like markets and general shopping centres." },
         { q: "Safe to walk in the rain?", a: "Use roofed areas and avoid puddles. Confirm official weather." },
         { q: "What food fits?", a: "Categories of warm food at warung near the monument." },
-        { q: "Is this affiliated?", a: "No. A non-profit guide." },
+        { q: "Is this affiliated?", a: "No. An independent guide." },
       ],
     },
   },
@@ -2643,14 +2643,14 @@ const batchD: Record<string, { id: TopicContent; en: TopicContent }> = {
   "taman-kota-ruang-publik": {
     id: {
       metaTitle: "Taman Kota & Ruang Publik Dekat Tugu Keris Siginjai Jambi",
-      metaDescription: "Kategori taman kota dan ruang publik di sekitar Tugu Keris Siginjai: taman rimba, plaza, jalur jalan kaki. Panduan nirlaba, arah umum.",
+      metaDescription: "Kategori taman kota dan ruang publik di sekitar Tugu Keris Siginjai: taman rimba, plaza, jalur jalan kaki. Panduan independen, arah umum.",
       h1: "Taman Kota & Ruang Publik di Sekitar Tugu",
       lead: "Untuk istirahat gratis dan terbuka, Kota Jambi punya kategori taman kota dan ruang publik. Panduan merangkum pilihannya tanpa menyebut satu nama resmi.",
       facts: [
         { label: "KATEGORI", value: "Taman & plaza" },
         { label: "BIAYA", value: "Umum/gratis" },
         { label: "KAWASAN", value: "Kota Jambi" },
-        { label: "STATUS", value: "Nirlaba" },
+        { label: "STATUS", value: "Independen" },
       ],
       sections: [
         {
@@ -2680,19 +2680,19 @@ const batchD: Record<string, { id: TopicContent; en: TopicContent }> = {
         { q: "Ada taman dekat monumen?", a: "Kategori taman kota dan hutan kota di Kota Jambi. Panduan tak menunjuk satu alamat." },
         { q: "Gratis?", a: "Ruang publik umumnya terbuka untuk umum. Konfirmasikan aturan setempat." },
         { q: "Ramah keluarga?", a: "Ya, ruang terbuka cocok keluarga. Awasi anak di area jalan." },
-        { q: "Apakah berafiliasi?", a: "Tidak. Nirlaba tanpa endorsement." },
+        { q: "Apakah berafiliasi?", a: "Tidak. Panduan independen tanpa endorsement." },
       ],
     },
     en: {
       metaTitle: "City Parks & Public Spaces Near Keris Siginjai Monument Jambi",
-      metaDescription: "Categories of city parks and public spaces around Keris Siginjai Monument: urban forest, plazas, walkways. A non-profit guide, general directions.",
+      metaDescription: "Categories of city parks and public spaces around Keris Siginjai Monument: urban forest, plazas, walkways. An independent guide, general directions.",
       h1: "City Parks & Public Spaces Around the Monument",
       lead: "For free, open rest, Jambi City has categories of city parks and public spaces. The guide summarises the options without naming one official place.",
       facts: [
         { label: "CATEGORY", value: "Parks & plazas" },
         { label: "COST", value: "Public/free" },
         { label: "AREA", value: "Jambi City" },
-        { label: "STATUS", value: "Non-profit" },
+        { label: "STATUS", value: "Independent" },
       ],
       sections: [
         {
@@ -2722,7 +2722,7 @@ const batchD: Record<string, { id: TopicContent; en: TopicContent }> = {
         { q: "Are there parks near the monument?", a: "Categories of city parks and urban forest in Jambi City. The guide names no single address." },
         { q: "Free?", a: "Public spaces are generally open to all. Confirm local rules." },
         { q: "Family-friendly?", a: "Yes, open spaces suit families. Watch children near roads." },
-        { q: "Is this affiliated?", a: "No. Non-profit with no endorsement." },
+        { q: "Is this affiliated?", a: "No. This guide makes no endorsements." },
       ],
     },
   },
@@ -2731,14 +2731,14 @@ const batchD: Record<string, { id: TopicContent; en: TopicContent }> = {
   "walking-tour-kota-baru": {
     id: {
       metaTitle: "Walking Tour Kota Baru dari Tugu Keris Siginjai Jambi",
-      metaDescription: "Rute jalan kaki mandiri di Kota Baru dari Tugu Keris Siginjai: monumen, koridor, ruang publik. Panduan nirlaba, bukan tur berbayar.",
+      metaDescription: "Rute jalan kaki mandiri di Kota Baru dari Tugu Keris Siginjai: monumen, koridor, ruang publik. Panduan independen, bukan tur berbayar.",
       h1: "Walking Tour Kota Baru dari Monumen",
       lead: "Kota Baru padat dan datar, cocok dijelajahi dengan berjalan kaki. Rute ini mulai dari monumen dan menyusuri koridor sekitarnya secara mandiri.",
       facts: [
         { label: "MODA", value: "Jalan kaki" },
         { label: "JARAK", value: "Dekat" },
         { label: "KAWASAN", value: "Kota Baru" },
-        { label: "STATUS", value: "Nirlaba" },
+        { label: "STATUS", value: "Independen" },
       ],
       sections: [
         {
@@ -2762,19 +2762,19 @@ const batchD: Record<string, { id: TopicContent; en: TopicContent }> = {
         { q: "Bisa jalan kaki dari monumen?", a: "Bisa; Kota Baru datar dan titik menarik dekat." },
         { q: "Perlu pemandu?", a: "Tidak. Panduan mandiri; gunakan peta umum." },
         { q: "Berapa lama rute?", a: "Fleksibel, tergantung banyaknya berhenti. Santai dalam 1–2 jam." },
-        { q: "Apakah berafiliasi?", a: "Tidak. Panduan nirlaba tanpa endorsement." },
+        { q: "Apakah berafiliasi?", a: "Tidak. Panduan independen tanpa endorsement." },
       ],
     },
     en: {
       metaTitle: "Kota Baru Walking Tour from Keris Siginjai Monument Jambi",
-      metaDescription: "A self-guided walking route in Kota Baru from Keris Siginjai Monument: monument, corridor, public spaces. A non-profit guide, not a paid tour.",
+      metaDescription: "A self-guided walking route in Kota Baru from Keris Siginjai Monument: monument, corridor, public spaces. An independent guide, not a paid tour.",
       h1: "Kota Baru Walking Tour from the Monument",
       lead: "Kota Baru is compact and flat, ideal to explore on foot. This route starts at the monument and follows the surrounding corridor on your own.",
       facts: [
         { label: "MODE", value: "On foot" },
         { label: "DISTANCE", value: "Close" },
         { label: "AREA", value: "Kota Baru" },
-        { label: "STATUS", value: "Non-profit" },
+        { label: "STATUS", value: "Independent" },
       ],
       sections: [
         {
@@ -2798,7 +2798,7 @@ const batchD: Record<string, { id: TopicContent; en: TopicContent }> = {
         { q: "Can I walk from the monument?", a: "Yes; Kota Baru is flat and the interesting points are close." },
         { q: "Do I need a guide?", a: "No. Self-guided; use a general map." },
         { q: "How long is the route?", a: "Flexible, depending on stops. Relaxed in 1–2 hours." },
-        { q: "Is this affiliated?", a: "No. A non-profit guide with no endorsement." },
+        { q: "Is this affiliated?", a: "No. An independent guide with no endorsement." },
       ],
     },
   },
